@@ -1,0 +1,7 @@
+# Sources and search record · 2026-11-27
+
+- [A. Osborne and A. Houck, Peak state transfer in trees and the cost of distance](https://arxiv.org/html/2611.21567v1). Definition 4.10 defines the complete layered chain; Theorem 4.9 gives the conditional exponential bound. The proof of that theorem considers a singleton cut under assumptions on a particular distance partition. Section 5 suggests an obstruction to transfer properly within chains while discussing the edge-cost question. The result here establishes the interlayer placement obstruction, not a solution for arbitrary graphs.
+- [G. Coutinho and H. Liu, No Laplacian Perfect State Transfer in Trees](https://arxiv.org/abs/1408.2935). Covers trees but not general variable-size chains, which can contain cycles.
+- [Laplacian quantum walks on blow-up graphs](https://arxiv.org/abs/2504.11585), also [journal publication](https://doi.org/10.1016/j.laa.2025.10.001). The blow-up there uses one fixed replication factor across the graph; this is not the variable-size layer condition above.
+- [Quantum walks do not like bridges](https://arxiv.org/abs/2112.03374) treats adjacency transfer on graphs with special bridge/cut configurations, rather than the combinatorial-Laplacian interlayer problem.
+- Targeted queries used the source identifier and the terms Laplacian perfect state transfer, interior or singleton layer, path blow-up, variable layer sizes, Fiedler vector, and cut vertex. The related results above were distinguished by their precise graph model, Hamiltonian and site-placement assumptions.
